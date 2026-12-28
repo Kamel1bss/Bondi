@@ -1,68 +1,11 @@
-# 🎨 Bondi — Creative Agency Landing Page
+# Bondi
 
-A fully static, multi-section agency landing page built with pure HTML & CSS. This was my very first HTML & CSS project.
+This was my very first HTML and CSS project. I built a creative agency landing page, from the dark navy introduction through the portfolio grid, team cards, blog and newsletter section.
 
-🔗 **Live Demo:** [kamel1bss.github.io/Bondi](https://kamel1bss.github.io/Bondi/)
+[Open the live page](https://kamel1bss.github.io/Bondi/) and narrow the window until the navigation collapses. The menu button uses Bootstrap’s bundled JavaScript. Scroll down to the portfolio and hover over a tile to see the custom styling. The category labels are static, and the login and newsletter controls have no backing service.
 
----
+Open [index.html](index.html) directly to run it locally. The page loads Bootstrap and Font Awesome from the project. My colors, spacing and hover rules are in [bondi.css](css/bondi.css).
 
-## 📸 Preview
+![Bondi’s navy introduction with the navigation and Get Started button](docs/landing.jpg)
 
-> Dark navy theme with a bold hero, services section, filterable portfolio grid, team showcase, blog, and footer.
-
----
-
-## 📄 Sections
-
-| Section | Description |
-|---------|-------------|
-| **Hero** | Full-screen intro with headline and CTA button |
-| **Services** | Graphic design, web design, and app design highlights |
-| **Portfolio** | Filterable image grid (All / Design / Code / Photography / Apps) |
-| **About** | Retina design feature block with laptop mockup |
-| **Team** | Meet the team cards with photos and quotes |
-| **CTA Banner** | "Start Your Project Now" call-to-action |
-| **Blog** | Latest posts with cover images and dates |
-| **Newsletter** | Email subscription input |
-| **Footer** | Links, about, and contact columns with logo |
-
----
-
-## 🛠️ Built With
-
-- **HTML5** — Semantic page structure
-- **CSS3** — Styling, layout, hover effects, and responsive design
-
-No frameworks. No JavaScript. No dependencies.
-
----
-
-## 🚀 Getting Started
-
-```bash
-git clone https://github.com/kamel1bss/Bondi.git
-cd Bondi
-```
-
-Then open `index.html` directly in your browser — no build step needed.
-
----
-
-## 📁 Project Structure
-
-```
-Bondi/
-├── index.html        # Full page markup
-├── style.css         # All styles
-└── imgs/             # Images (logo, portfolio, team, blog, tech logos)
-```
-
----
-
-## 🎓 About
-
-This was my very first HTML & CSS project, built to practice creating a real-world landing page layout from scratch — covering navbars, hero sections, grids, cards, and footers using pure fundamentals. No libraries, no shortcuts.
-
----
-
-Made with ❤️ by Kamel — Egypt
+Made by Kamel in Egypt.
